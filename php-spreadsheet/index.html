@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Report</title>
+</head>
+<body>
+
+    <h2>Generate Employee Excel Report</h2>
+
+    <form action="2.php" method="POST">
+
+        <label>Company Name:</label>
+        <input type="text" name="company"
+               value="Real Time Application Center" required>
+
+        <br><br>
+
+        <label>From Date:</label>
+        <input type="date" name="fromdate"
+               value="2021-02-01" required>
+
+        <br><br>
+
+        <label>To Date:</label>
+        <input type="date" name="todate"
+               value="2022-10-20" required>
+
+        <br><br>
+
+        <button type="submit">Download Excel</button>
+
+    </form>
+
+</body>
+</html>

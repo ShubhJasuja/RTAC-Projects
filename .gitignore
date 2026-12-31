@@ -1,0 +1,10 @@
+# Composer dependencies
+vendor/
+composer.phar
+
+# Sensitive files
+.env
+config.php
+
+# Logs
+*.log
